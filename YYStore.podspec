@@ -21,14 +21,14 @@ Pod::Spec.new do |s|
 TODO: Add long description of the pod here.
                        DESC
 
-  s.homepage         = 'https://github.com/arno/YYStore'
+  s.homepage         = 'https://github.com/htyo/YYStore'
   # s.screenshots     = 'www.example.com/screenshots_1', 'www.example.com/screenshots_2'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
-  s.author           = { 'arno' => 'arno.yy.chen@icloud.com' }
-  s.source           = { :git => 'https://github.com/arno/YYStore.git', :tag => s.version.to_s }
+  s.author           = { 'htyo' => 'arno.yy.chen@icloud.com' }
+  s.source           = { :git => 'https://github.com/htyo/YYStore.git', :tag => s.version.to_s }
   # s.social_media_url = 'https://twitter.com/<TWITTER_USERNAME>'
 
-  s.ios.deployment_target = '10.0'
+  s.ios.deployment_target = '12.0'
 
   s.source_files = 'YYStore/Classes/**/*'
   
