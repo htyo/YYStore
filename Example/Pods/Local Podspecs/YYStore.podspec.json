@@ -1,0 +1,22 @@
+{
+  "name": "YYStore",
+  "version": "0.1.0",
+  "summary": "A short description of YYStore.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/arno/YYStore",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "arno": "arno.yy.chen@icloud.com"
+  },
+  "source": {
+    "git": "https://github.com/arno/YYStore.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "10.0"
+  },
+  "source_files": "YYStore/Classes/**/*"
+}

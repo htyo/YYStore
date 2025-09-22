@@ -1,0 +1,6 @@
+framework module Pods_YYStore_Tests {
+  umbrella header "Pods-YYStore_Tests-umbrella.h"
+
+  export *
+  module * { export * }
+}

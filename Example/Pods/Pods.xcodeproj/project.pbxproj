@@ -1,0 +1,795 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		18620E448B87439391B7788D4F0C17E0 /* Pods-YYStore_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = BE0BD69739FCBB567453A7100C520B0A /* Pods-YYStore_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		21D77A4C57A68163BB731BBD3F09BF4F /* Pods-YYStore_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E810E68B66CBFE06D0DD1D227A43E153 /* Pods-YYStore_Tests-dummy.m */; };
+		35AF17FCA6EE68A2555AE4609528FF4E /* YYStore.m in Sources */ = {isa = PBXBuildFile; fileRef = 0DF497ED011758783026BF04943B7C3E /* YYStore.m */; };
+		489FCDA09A0B961E53BF5FE720D834E0 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		73E114D4600973BAF03A2CA72E539230 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		87C0D9BDCE977DFA3CB76F304E9D6D47 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		A1979A119C9B6D763DC621AF5D47D81A /* Pods-YYStore_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 08793A7BB684FB67C855C66870A1173F /* Pods-YYStore_Example-dummy.m */; };
+		AF18184466CE95146830094CA89866CC /* YYStore-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = EB948E311B50DC26A324D6DA19DDA667 /* YYStore-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D28136D5A4031FF0949A9C14015A371A /* YYStore-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AE4F95D9F2508315573473BD65ED65 /* YYStore-dummy.m */; };
+		DF4766A7D6B63A64BA8C3F62997D4113 /* YYStore.h in Headers */ = {isa = PBXBuildFile; fileRef = 5F25D5B794142811F431493C7F18DABE /* YYStore.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FFEFCC31836F4D5CE3E4CB10E34A24CF /* Pods-YYStore_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = E09948DF5C08505214E543A314F7174A /* Pods-YYStore_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		63E608F727EC34BF19963F1AD46A16D5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E3BA0D2F233F27BB1EB6853229631AD2;
+			remoteInfo = YYStore;
+		};
+		8DD0407A83791120649C71779684FC66 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5A5F4161641059298D02FBE63FE53B54;
+			remoteInfo = "Pods-YYStore_Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		074695BDECBC578E78390723347BE466 /* YYStore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = YYStore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		08793A7BB684FB67C855C66870A1173F /* Pods-YYStore_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-YYStore_Example-dummy.m"; sourceTree = "<group>"; };
+		0DF497ED011758783026BF04943B7C3E /* YYStore.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYStore.m; path = YYStore/Classes/YYStore.m; sourceTree = "<group>"; };
+		0E4551AC1A7A386297CD0881A3DCC8D2 /* Pods-YYStore_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-YYStore_Tests-Info.plist"; sourceTree = "<group>"; };
+		2EEEDFE185B9B2B7EAED437095D77358 /* Pods-YYStore_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-YYStore_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		3642D4BA8DB390653783B42447515688 /* Pods-YYStore_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-YYStore_Example-Info.plist"; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		41BC60C76F39A0A68D34C69649947C65 /* Pods-YYStore_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-YYStore_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		527364D4EA067B4976C36A924565A77A /* Pods-YYStore_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-YYStore_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		55EE4869927100A8639EF83846DAC751 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		5DCE93A689FE275B17EFD8491DE9CB45 /* Pods-YYStore_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-YYStore_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		5F25D5B794142811F431493C7F18DABE /* YYStore.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYStore.h; path = YYStore/Classes/YYStore.h; sourceTree = "<group>"; };
+		621D549F3B9FD093032D498E1F4561C0 /* Pods-YYStore_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-YYStore_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		6961230F219FD41891D3DD006E152A02 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		6EA3EED84F48D0B430708E1D4D775567 /* Pods-YYStore_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-YYStore_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		6F76C358065E8DD5586BEAA0E9DC34DC /* Pods_YYStore_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_YYStore_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		75FDFAFF5EF0AB44B458051A9B9BAE66 /* Pods_YYStore_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_YYStore_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		77BDAEE36C33B3C0C062B49BB61DFA56 /* YYStore.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = YYStore.debug.xcconfig; sourceTree = "<group>"; };
+		7FE2AA1CEE07FC3142948D1B2DA2C6DE /* Pods-YYStore_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-YYStore_Tests.modulemap"; sourceTree = "<group>"; };
+		94A13C1A65B1B7A3CFBA97C749BA188C /* YYStore.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = YYStore.podspec; sourceTree = "<group>"; tabWidth = 2; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A4AE4F95D9F2508315573473BD65ED65 /* YYStore-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "YYStore-dummy.m"; sourceTree = "<group>"; };
+		A87E4D658D7188BC7598C7A64E7EF468 /* YYStore.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = YYStore.release.xcconfig; sourceTree = "<group>"; };
+		B0C41D046B37136523AA0CC359505E3E /* YYStore-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "YYStore-prefix.pch"; sourceTree = "<group>"; };
+		B8B690ABB9F99ADB4FD3C3C3FE80F0D3 /* Pods-YYStore_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-YYStore_Example.modulemap"; sourceTree = "<group>"; };
+		BE0BD69739FCBB567453A7100C520B0A /* Pods-YYStore_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-YYStore_Tests-umbrella.h"; sourceTree = "<group>"; };
+		D3CA6BCA2EBFE1D826549F81090F564F /* Pods-YYStore_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-YYStore_Example.release.xcconfig"; sourceTree = "<group>"; };
+		E09948DF5C08505214E543A314F7174A /* Pods-YYStore_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-YYStore_Example-umbrella.h"; sourceTree = "<group>"; };
+		E2519936D7D71D3DB95E07ACF3ABBE58 /* Pods-YYStore_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-YYStore_Example-frameworks.sh"; sourceTree = "<group>"; };
+		E2D8A85BA0C5221F26CE289D39A8F28B /* Pods-YYStore_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-YYStore_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		E4220B8EED9EF13E8A88D3C753732650 /* YYStore-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "YYStore-Info.plist"; sourceTree = "<group>"; };
+		E810E68B66CBFE06D0DD1D227A43E153 /* Pods-YYStore_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-YYStore_Tests-dummy.m"; sourceTree = "<group>"; };
+		EB437A5086E99AD37F8B0C797B7CB276 /* YYStore.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = YYStore.modulemap; sourceTree = "<group>"; };
+		EB948E311B50DC26A324D6DA19DDA667 /* YYStore-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "YYStore-umbrella.h"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1B2938E2BAEB4A7C1BB20421EF41C247 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				73E114D4600973BAF03A2CA72E539230 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		67397F5C274F5769310D0540CD7E8EA4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				489FCDA09A0B961E53BF5FE720D834E0 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6F9A34D811D282F889B7513DA94ABCF6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87C0D9BDCE977DFA3CB76F304E9D6D47 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		22FA58D785A5813E2A4C2C358FCA0DBF /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				6961230F219FD41891D3DD006E152A02 /* LICENSE */,
+				55EE4869927100A8639EF83846DAC751 /* README.md */,
+				94A13C1A65B1B7A3CFBA97C749BA188C /* YYStore.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		7A5AD2A56E7E11E37198C0FB68714ABD /* Pods-YYStore_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				7FE2AA1CEE07FC3142948D1B2DA2C6DE /* Pods-YYStore_Tests.modulemap */,
+				2EEEDFE185B9B2B7EAED437095D77358 /* Pods-YYStore_Tests-acknowledgements.markdown */,
+				5DCE93A689FE275B17EFD8491DE9CB45 /* Pods-YYStore_Tests-acknowledgements.plist */,
+				E810E68B66CBFE06D0DD1D227A43E153 /* Pods-YYStore_Tests-dummy.m */,
+				0E4551AC1A7A386297CD0881A3DCC8D2 /* Pods-YYStore_Tests-Info.plist */,
+				BE0BD69739FCBB567453A7100C520B0A /* Pods-YYStore_Tests-umbrella.h */,
+				6EA3EED84F48D0B430708E1D4D775567 /* Pods-YYStore_Tests.debug.xcconfig */,
+				621D549F3B9FD093032D498E1F4561C0 /* Pods-YYStore_Tests.release.xcconfig */,
+			);
+			name = "Pods-YYStore_Tests";
+			path = "Target Support Files/Pods-YYStore_Tests";
+			sourceTree = "<group>";
+		};
+		ACAB31F9B8B8E2E85B84A3A74FB88432 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				F94137901A1E8D7D6CDC1D5C5FC1379A /* Pods-YYStore_Example */,
+				7A5AD2A56E7E11E37198C0FB68714ABD /* Pods-YYStore_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		B7C1B840F45A3B88BAB86BD7513DE769 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				EB437A5086E99AD37F8B0C797B7CB276 /* YYStore.modulemap */,
+				A4AE4F95D9F2508315573473BD65ED65 /* YYStore-dummy.m */,
+				E4220B8EED9EF13E8A88D3C753732650 /* YYStore-Info.plist */,
+				B0C41D046B37136523AA0CC359505E3E /* YYStore-prefix.pch */,
+				EB948E311B50DC26A324D6DA19DDA667 /* YYStore-umbrella.h */,
+				77BDAEE36C33B3C0C062B49BB61DFA56 /* YYStore.debug.xcconfig */,
+				A87E4D658D7188BC7598C7A64E7EF468 /* YYStore.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/YYStore";
+			sourceTree = "<group>";
+		};
+		C43BB1ADBABF4D325C03AFB4A6436557 /* YYStore */ = {
+			isa = PBXGroup;
+			children = (
+				5F25D5B794142811F431493C7F18DABE /* YYStore.h */,
+				0DF497ED011758783026BF04943B7C3E /* YYStore.m */,
+				22FA58D785A5813E2A4C2C358FCA0DBF /* Pod */,
+				B7C1B840F45A3B88BAB86BD7513DE769 /* Support Files */,
+			);
+			name = YYStore;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D9EDC58CA8129634BAF842238F8B547A /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				E118AFA32D7312023D8EC0F151E9CC34 /* Products */,
+				ACAB31F9B8B8E2E85B84A3A74FB88432 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D9EDC58CA8129634BAF842238F8B547A /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				C43BB1ADBABF4D325C03AFB4A6436557 /* YYStore */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		E118AFA32D7312023D8EC0F151E9CC34 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6F76C358065E8DD5586BEAA0E9DC34DC /* Pods_YYStore_Example.framework */,
+				75FDFAFF5EF0AB44B458051A9B9BAE66 /* Pods_YYStore_Tests.framework */,
+				074695BDECBC578E78390723347BE466 /* YYStore.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		F94137901A1E8D7D6CDC1D5C5FC1379A /* Pods-YYStore_Example */ = {
+			isa = PBXGroup;
+			children = (
+				B8B690ABB9F99ADB4FD3C3C3FE80F0D3 /* Pods-YYStore_Example.modulemap */,
+				E2D8A85BA0C5221F26CE289D39A8F28B /* Pods-YYStore_Example-acknowledgements.markdown */,
+				527364D4EA067B4976C36A924565A77A /* Pods-YYStore_Example-acknowledgements.plist */,
+				08793A7BB684FB67C855C66870A1173F /* Pods-YYStore_Example-dummy.m */,
+				E2519936D7D71D3DB95E07ACF3ABBE58 /* Pods-YYStore_Example-frameworks.sh */,
+				3642D4BA8DB390653783B42447515688 /* Pods-YYStore_Example-Info.plist */,
+				E09948DF5C08505214E543A314F7174A /* Pods-YYStore_Example-umbrella.h */,
+				41BC60C76F39A0A68D34C69649947C65 /* Pods-YYStore_Example.debug.xcconfig */,
+				D3CA6BCA2EBFE1D826549F81090F564F /* Pods-YYStore_Example.release.xcconfig */,
+			);
+			name = "Pods-YYStore_Example";
+			path = "Target Support Files/Pods-YYStore_Example";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		63BB7A574F68CF5FA5D081896DD05C26 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FFEFCC31836F4D5CE3E4CB10E34A24CF /* Pods-YYStore_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		731CE60E1E47DA709F07AAB8AFC5EDEC /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF4766A7D6B63A64BA8C3F62997D4113 /* YYStore.h in Headers */,
+				AF18184466CE95146830094CA89866CC /* YYStore-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E763544C48A9738FD06C2624CFCF94DB /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				18620E448B87439391B7788D4F0C17E0 /* Pods-YYStore_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		5A5F4161641059298D02FBE63FE53B54 /* Pods-YYStore_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4E345FE9116F555D0427EB4F74B5A2FD /* Build configuration list for PBXNativeTarget "Pods-YYStore_Example" */;
+			buildPhases = (
+				63BB7A574F68CF5FA5D081896DD05C26 /* Headers */,
+				957CF379E205047123466AE0BFA7C479 /* Sources */,
+				67397F5C274F5769310D0540CD7E8EA4 /* Frameworks */,
+				DFA885E7C4DA21C9D1422EB218973619 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				501255003EE9068915C82E23CA2D187D /* PBXTargetDependency */,
+			);
+			name = "Pods-YYStore_Example";
+			productName = Pods_YYStore_Example;
+			productReference = 6F76C358065E8DD5586BEAA0E9DC34DC /* Pods_YYStore_Example.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		888E19E84AE031048B2C2D7A22FAEEE2 /* Pods-YYStore_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 29AA9CCB25C1F30E14B6DB93148E57C2 /* Build configuration list for PBXNativeTarget "Pods-YYStore_Tests" */;
+			buildPhases = (
+				E763544C48A9738FD06C2624CFCF94DB /* Headers */,
+				555B557219EA1567F9DFBF2B29534D86 /* Sources */,
+				1B2938E2BAEB4A7C1BB20421EF41C247 /* Frameworks */,
+				8EB13FC8E30AA1294BE7A85C6E077743 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				94F2325179E77F10C1B4ECB7C5AB67A4 /* PBXTargetDependency */,
+			);
+			name = "Pods-YYStore_Tests";
+			productName = Pods_YYStore_Tests;
+			productReference = 75FDFAFF5EF0AB44B458051A9B9BAE66 /* Pods_YYStore_Tests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		E3BA0D2F233F27BB1EB6853229631AD2 /* YYStore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ADA0F5AAD8B42644843AA7D4C767CFDB /* Build configuration list for PBXNativeTarget "YYStore" */;
+			buildPhases = (
+				731CE60E1E47DA709F07AAB8AFC5EDEC /* Headers */,
+				3B5479458938FF65B4EEB448435E6C4D /* Sources */,
+				6F9A34D811D282F889B7513DA94ABCF6 /* Frameworks */,
+				EB9266559D6CC379D122C7B939CB77AC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YYStore;
+			productName = YYStore;
+			productReference = 074695BDECBC578E78390723347BE466 /* YYStore.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = E118AFA32D7312023D8EC0F151E9CC34 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5A5F4161641059298D02FBE63FE53B54 /* Pods-YYStore_Example */,
+				888E19E84AE031048B2C2D7A22FAEEE2 /* Pods-YYStore_Tests */,
+				E3BA0D2F233F27BB1EB6853229631AD2 /* YYStore */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8EB13FC8E30AA1294BE7A85C6E077743 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DFA885E7C4DA21C9D1422EB218973619 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EB9266559D6CC379D122C7B939CB77AC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3B5479458938FF65B4EEB448435E6C4D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35AF17FCA6EE68A2555AE4609528FF4E /* YYStore.m in Sources */,
+				D28136D5A4031FF0949A9C14015A371A /* YYStore-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		555B557219EA1567F9DFBF2B29534D86 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				21D77A4C57A68163BB731BBD3F09BF4F /* Pods-YYStore_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		957CF379E205047123466AE0BFA7C479 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1979A119C9B6D763DC621AF5D47D81A /* Pods-YYStore_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		501255003EE9068915C82E23CA2D187D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = YYStore;
+			target = E3BA0D2F233F27BB1EB6853229631AD2 /* YYStore */;
+			targetProxy = 63E608F727EC34BF19963F1AD46A16D5 /* PBXContainerItemProxy */;
+		};
+		94F2325179E77F10C1B4ECB7C5AB67A4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-YYStore_Example";
+			target = 5A5F4161641059298D02FBE63FE53B54 /* Pods-YYStore_Example */;
+			targetProxy = 8DD0407A83791120649C71779684FC66 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		206F7D33D01FCACD6BF2449846AA41D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 621D549F3B9FD093032D498E1F4561C0 /* Pods-YYStore_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-YYStore_Tests/Pods-YYStore_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-YYStore_Tests/Pods-YYStore_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		66E74B2114637C2DC8FCE0B0F67AC94B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A87E4D658D7188BC7598C7A64E7EF468 /* YYStore.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/YYStore/YYStore-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/YYStore/YYStore-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/YYStore/YYStore.modulemap";
+				PRODUCT_MODULE_NAME = YYStore;
+				PRODUCT_NAME = YYStore;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		6DF299BAB152C4DA71BA0F03749098F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 41BC60C76F39A0A68D34C69649947C65 /* Pods-YYStore_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-YYStore_Example/Pods-YYStore_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-YYStore_Example/Pods-YYStore_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		7EE7A78859F657F6BEFC651185B43192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		B10B860835768871682A7BF26D88D744 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D3CA6BCA2EBFE1D826549F81090F564F /* Pods-YYStore_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-YYStore_Example/Pods-YYStore_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-YYStore_Example/Pods-YYStore_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		B4F2EC9447561337C83F84523C856D4C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 77BDAEE36C33B3C0C062B49BB61DFA56 /* YYStore.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/YYStore/YYStore-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/YYStore/YYStore-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/YYStore/YYStore.modulemap";
+				PRODUCT_MODULE_NAME = YYStore;
+				PRODUCT_NAME = YYStore;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		B9A74BB391F6180984C43E0E27C91D84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6EA3EED84F48D0B430708E1D4D775567 /* Pods-YYStore_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-YYStore_Tests/Pods-YYStore_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-YYStore_Tests/Pods-YYStore_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		D299434AB35E7FD6F7921C8EF24742FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		29AA9CCB25C1F30E14B6DB93148E57C2 /* Build configuration list for PBXNativeTarget "Pods-YYStore_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9A74BB391F6180984C43E0E27C91D84 /* Debug */,
+				206F7D33D01FCACD6BF2449846AA41D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D299434AB35E7FD6F7921C8EF24742FF /* Debug */,
+				7EE7A78859F657F6BEFC651185B43192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4E345FE9116F555D0427EB4F74B5A2FD /* Build configuration list for PBXNativeTarget "Pods-YYStore_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DF299BAB152C4DA71BA0F03749098F3 /* Debug */,
+				B10B860835768871682A7BF26D88D744 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ADA0F5AAD8B42644843AA7D4C767CFDB /* Build configuration list for PBXNativeTarget "YYStore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4F2EC9447561337C83F84523C856D4C /* Debug */,
+				66E74B2114637C2DC8FCE0B0F67AC94B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

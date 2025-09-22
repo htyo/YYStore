@@ -1,0 +1,6 @@
+framework module YYStore {
+  umbrella header "YYStore-umbrella.h"
+
+  export *
+  module * { export * }
+}

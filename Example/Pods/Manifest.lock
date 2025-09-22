@@ -1,0 +1,16 @@
+PODS:
+  - YYStore (0.1.0)
+
+DEPENDENCIES:
+  - YYStore (from `../`)
+
+EXTERNAL SOURCES:
+  YYStore:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  YYStore: 37735546fd51fba05c4544e4a0302c1b9d6a392d
+
+PODFILE CHECKSUM: 631e8e031197e96dd1908982eb4b19d53c0ba50a
+
+COCOAPODS: 1.16.2
